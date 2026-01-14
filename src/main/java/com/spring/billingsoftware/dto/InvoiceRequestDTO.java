@@ -2,32 +2,22 @@ package com.spring.billingsoftware.dto;
 
 import com.spring.billingsoftware.model.Customer;
 import com.spring.billingsoftware.model.InvoiceItem;
-
 import java.util.List;
 
 public class InvoiceRequestDTO {
     private Customer customer;
     private List<InvoiceItem> items;
-    private int discount;
+    private double discount;
 
-    public Customer getCustomer() {
-        return customer;
-    }
-    public void setCustomer(Customer customer) {
-        this.customer = customer;
-    }
+    public InvoiceRequestDTO() {}
 
-    public List<InvoiceItem> getItems() {
-        return items;
-    }
-    public void setItems(List<InvoiceItem> items) {
-        this.items = items;
-    }
+    // getters and setters
+    public Customer getCustomer() { return customer; }
+    public void setCustomer(Customer customer) { this.customer = customer; }
 
-    public int getDiscount() {
-        return discount;
-    }
-    public void setDiscount(int discount) {
-        this.discount = discount;
-    }
+    public List<InvoiceItem> getItems() { return items; }
+    public void setItems(List<InvoiceItem> items) { this.items = items; }
+
+    public double getDiscount() { return discount; }
+    public void setDiscount(double discount) { this.discount = discount; }
 }

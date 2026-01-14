@@ -5,10 +5,8 @@ import com.spring.billingsoftware.model.InvoiceItem;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
-
 @Service
 public class InvoiceServiceImpl implements InvoiceService {
-
     @Override
     public Invoice createInvoice(int customerId, List<InvoiceItem> items, double discount) {
         return null;

@@ -16,7 +16,11 @@ public class CustomerService {
     }
 
     public Customer addCustomer(Customer customer) {
-        return repository.save(customer);
+        int rows = repository.save(customer);
+        if (rows == 0) {
+            throw new RuntimeException("Failed to insert customer");
+        }
+        return customer;
     }
 
     public List<Customer> getAllCustomers() {
@@ -32,8 +36,8 @@ public class CustomerService {
     }
 
     public boolean deleteCustomer(int id) {
-        boolean deleted = repository.deleteById(id);
-        if (!deleted) {
+        int rows = repository.deleteById(id);
+        if (rows == 0) {
             throw new ResourceNotFoundException("Customer with ID " + id + " not found");
         }
         return true;

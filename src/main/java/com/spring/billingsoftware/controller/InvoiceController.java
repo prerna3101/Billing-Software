@@ -32,6 +32,7 @@ public class InvoiceController {
 
     @GetMapping
     public ResponseEntity<?> getAllInvoices() {
+
         return ResponseEntity.ok(service.getAllInvoices());
     }
 

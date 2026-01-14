@@ -8,10 +8,7 @@ import java.util.List;
 
 public interface InvoiceService {
     Invoice createInvoice(int customerId, List<InvoiceItem> items, double discount);
-
     List<Invoice> getAllInvoices();
-
     Invoice getInvoiceById(int id);
-
     List<Invoice> getInvoicesByCustomer(int customerId);
 }
